@@ -1,9 +1,12 @@
 {
-  "name": "@modelcontextprotocol/server-project-handoffs",
+  "name": "@iflow-mcp/project-handoffs",
   "version": "0.1.0",
   "description": "MCP server for managing AI session handoffs and next steps",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "project-handoffs": "./build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
